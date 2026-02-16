@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vértice Justiça</title>
+
+    <!-- ARQUIVOS CSS E FAVICON -->
+
+    <link rel="stylesheet" href="./src/input.css">
+    <link rel="stylesheet" href="src/CSS/style.css">
+    <link rel="stylesheet" href="src/CSS/scroll.css">
+    <link href="./src/CSS/output.css" rel="stylesheet">
+    <link rel="shortcut icon" href="src/images/logo-justica.png" type="image/x-icon">
+
+    <!-- INSTALAÇÃO DO TAILWIND -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+    <!-- INSTALAÇÃO DAS ANIMAÇÕES -->
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+
+    <!-- ARQUIVOS DE FONTE -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="rubik">
+
+    <!-- CABEÇALHO -->
+
+    <div class="bg-white pb-6 sm:pb-8 lg:pb-12">
+        <div class="mx-auto max-w-screen-2xl px-4 md:px-8">
+            <header data-aos="fade-down" data-aos-easing="linear" data-aos-duration="800" class="py-10">
+                <nav class="bg-white border-gray-200 px-4 lg:px-6 py-2.5">
+                    <div class="flex flex-wrap justify-between items-center mx-auto max-w-7xl">
+                        <a href="https://flowbite.com" class="flex items-center">
+                            <img src="src/images/logo-justica.png" class="mr-3 h-6 sm:h-9 " alt="Vértice Logo" />
+                            <span
+                                class="self-center text-xl font-semibold whitespace-nowrap dark:text-black">Vértice</span>
+                        </a>
+                        <div class="flex items-center lg:order-2">
+                            <a id="botao-consulta-gratuita" href="#"
+                                class="hidden rounded-lg bg-gray-200 px-8 py-3 text-center text-sm font-semibold text-gray-500 outline-none ring-indigo-300 transition duration-300 hover:bg-[#B49C73] hover:text-white focus-visible:ring lg:inline-block">Consulta
+                                gratuita</a>
+
+                            <button data-collapse-toggle="mobile-menu-2" type="button"
+                                class="inline-flex items-center p-2 ml-1 text-sm text-gray-500 rounded-lg lg:hidden"
+                                aria-controls="mobile-menu-2" aria-expanded="false">
+                                <span class="sr-only">Open main menu</span>
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd"
+                                        d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                                <svg class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd"
+                                        d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="hidden justify-between items-center w-full lg:flex lg:w-auto lg:order-1"
+                            id="mobile-menu-2">
+                            <ul class="gap-6 flex flex-col mt-4 font-medium lg:flex-row lg:space-x-8 lg:mt-0">
+                                <li style="margin: 0;">
+                                    <a href="#" class="text-lg font-normal text-[#B49C73]"
+                                        aria-current="page">Início</a>
+                                </li>
+                                <li>
+                                    <a href="#quem-somos"
+                                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Sobre</a>
+                                </li>
+                                <li>
+                                    <a href="#areas-de-atuacao"
+                                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Áreas
+                                        de atuação</a>
+                                </li>
+                                <li>
+                                    <a href="#advogados"
+                                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Advogados</a>
+                                </li>
+                                <li>
+                                    <a href="#depoimentos"
+                                    class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Depoimentos</a>
+                                </li>
+                                <li>
+                                    <a href="#contato"
+                                    class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Contato</a>
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                    </div>
+                </nav>
+            </header>
+            <!-- <header class="mb-4 flex items-center justify-between py-4 md:py-8">
+                <a href="/" class="inline-flex items-center gap-2.5 text-2xl font-bold text-black md:text-3xl"
+                    aria-label="logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                        class="size-7 text-[#B49C73]">
+                        <path fill-rule="evenodd"
+                            d="M12 2.25a.75.75 0 0 1 .75.75v.756a49.106 49.106 0 0 1 9.152 1 .75.75 0 0 1-.152 1.485h-1.918l2.474 10.124a.75.75 0 0 1-.375.84A6.723 6.723 0 0 1 18.75 18a6.723 6.723 0 0 1-3.181-.795.75.75 0 0 1-.375-.84l2.474-10.124H12.75v13.28c1.293.076 2.534.343 3.697.776a.75.75 0 0 1-.262 1.453h-8.37a.75.75 0 0 1-.262-1.453c1.162-.433 2.404-.7 3.697-.775V6.24H6.332l2.474 10.124a.75.75 0 0 1-.375.84A6.723 6.723 0 0 1 5.25 18a6.723 6.723 0 0 1-3.181-.795.75.75 0 0 1-.375-.84L4.168 6.241H2.25a.75.75 0 0 1-.152-1.485 49.105 49.105 0 0 1 9.152-1V3a.75.75 0 0 1 .75-.75Zm4.878 13.543 1.872-7.662 1.872 7.662h-3.744Zm-9.756 0L5.25 8.131l-1.872 7.662h3.744Z"
+                            clip-rule="evenodd" />
+                    </svg>
+
+
+                    Vértice
+                </a>
+                
+                <nav class="hidden gap-8 lg:flex">
+                    <a href="#" class="text-lg font-medium text-[#B49C73]">Início</a>
+                    <a href="#"
+                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Sobre</a>
+                    <a href="#"
+                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Áreas
+                        de atuação</a>
+                    <a href="#"
+                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Advogados</a>
+                    <a href="#"
+                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Depoimentos</a>
+                    <a href="#"
+                        class="text-lg font-light text-gray-600 transition duration-100 hover:text-[#B49C73]">Contato</a>
+                </nav>
+               
+                <a href="#"
+                    class="hidden rounded-lg bg-gray-200 px-8 py-3 text-center text-sm font-semibold text-gray-500 outline-none ring-indigo-300 transition duration-300 hover:bg-[#B49C73] hover:text-white focus-visible:ring md:text-base lg:inline-block">Consulta
+                    gratuita</a>
+
+                <button type="button"
+                    class="inline-flex items-center gap-2 rounded-lg bg-[#B49C73] px-2.5 py-2 text-sm font-semibold text-white md:text-base lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                        <path fill-rule="evenodd"
+                            d="M3 5.25a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 5.25Zm0 4.5A.75.75 0 0 1 3.75 9h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 9.75Zm0 4.5a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Zm0 4.5a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"
+                            clip-rule="evenodd" />
+                    </svg>
+
+                </button>
+                
+            </header> -->
+
+            <!-- HERO -->
+
+            <div data-aos="fade-up" data-aos-duration="800" data-aos-easing="linear" class="w-full bg-center bg-cover h-[38rem]" style="background-image: url('src/images/hero_bg.jpg');">
+                <div class="flex items-center justify-center w-full h-full bg-gray-900/40">
+                    <div class="text-center">
+                        <h1 class="text-3xl mb-2.5 font-semibold text-white lg:text-7xl">Vértice Justiça</h1>
+                        <p class="text-white">Defendendo seus direitos com transparência e dedicação.</p>
+                        <button
+                            class="w-full px-5 py-2 mt-4 font-normal text-white capitalize transition-colors duration-300 transform bg-[#B49C73] rounded-md lg:w-auto hover:bg-[#C6AD83]">Consulta
+                            gratuita</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SOBRE + STATS -->
+
+    <div id="quem-somos" class="py-16 my-20 sm:py-8 lg:py-12">
+        <div class="mx-auto max-w-7xl px-4 md:px-8">
+            <div class="grid gap-8 md:grid-cols-2 lg:gap-12">
+                <div>
+                    <div data-aos="fade-right" data-aos-duration="1000" class="h-64 overflow-hidden rounded-lg bg-gray-100 shadow-lg md:h-auto">
+                    <img src="src/images/foto-sobre-2.jpg" loading="lazy" alt="Photo by Martin Sanchez"
+                    class="h-full w-full object-cover object-center" />
+                    </div>
+                </div>
+
+                <div data-aos="fade-left" data-aos-duration="1000" class="md:pt-8">
+                    <p class="text-center font-bold text-[#B49C73] md:text-left">Quem somos</p>
+
+                    <h1 class="mb-4 text-center text-2xl font-bold text-gray-800 sm:text-3xl md:mb-6 md:text-left">Sobre
+                        o Vértice Justiça</h1>
+
+                    <p class="mb-6 text-gray-700 sm:text-lg md:mb-8">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde eum, labore vel sit exercitationem
+                        dolore assumenda odit aliquid deleniti quae quos commodi optio ipsam quas, eligendi nesciunt
+                        veritatis! Amet, saepe.<br /><br />
+
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta voluptas recusandae, error illo
+                        nobis atque! Laboriosam magnam nesciunt recusandae, ea quasi, nam voluptate, quis ipsam quaerat
+                        eveniet debitis distinctio repellendus.
+                    </p>
+
+                    <h2 class="mb-2 text-center text-xl font-bold text-gray-800 sm:text-2xl md:mb-4 md:text-left">
+                        Nossa vantagem competitiva</h2>
+
+                    <p class="mb-6 text-gray-700 sm:text-lg md:mb-8">Lorem ipsum dolor, sit amet consectetur adipisicing
+                        elit. Sint fugiat eius, obcaecati quasi ipsam explicabo doloribus. Vitae animi culpa eius
+                        possimus magnam ad deserunt rem quos magni in, sunt harum. Lorem ipsum dolor sit amet
+                        consectetur adipisicing elit. Id doloremque reiciendis sint laboriosam nulla amet, vero aut,
+                        eius, error ipsum voluptatibus ipsa magni quidem. Debitis recusandae aperiam repellat expedita
+                        nulla.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STATS -->
+
+    <div data-aos="fade-up" data-aos-duration="1500" class="px-4 mx-auto sm:max-w-xl md:max-w-full lg:max-w-7xl md:px-24 lg:px-8 lg:py-20">
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="text-center">
+                <div
+                    class="flex items-center justify-center w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-50 sm:w-12 sm:h-12">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" />
+                    </svg>
+
+                </div>
+                <h6 class="text-4xl font-bold text-[#B49C73]">+800</h6>
+                <p class="mb-2 font-bold text-md">Casos Atendidos</p>
+                <p class="text-gray-700">
+                    Atuação sólida e estratégica em diversas áreas do Direito.
+                </p>
+            </div>
+            <div class="text-center">
+                <div
+                    class="flex items-center justify-center w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-50 sm:w-12 sm:h-12">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M10.125 2.25h-4.5c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125v-9M10.125 2.25h.375a9 9 0 0 1 9 9v.375M10.125 2.25A3.375 3.375 0 0 1 13.5 5.625v1.5c0 .621.504 1.125 1.125 1.125h1.5a3.375 3.375 0 0 1 3.375 3.375M9 15l2.25 2.25L15 12" />
+                    </svg>
+
+                </div>
+                <h6 class="text-4xl font-bold text-[#B49C73] text-deep-purple-accent-400">+9.300</h6>
+                <p class="mb-2 font-bold text-md">Processos conduzidos</p>
+                <p class="text-gray-700">
+                    Experiência prática na resolução de demandas judiciais e extrajudiciais.
+                </p>
+            </div>
+            <div class="text-center">
+                <div
+                    class="flex items-center justify-center w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-50 sm:w-12 sm:h-12">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+                    </svg>
+
+
+                </div>
+                <h6 class="text-4xl font-bold text-[#B49C73] text-deep-purple-accent-400">15+</h6>
+                <p class="mb-2 font-bold text-md">Anos de Experiência</p>
+                <p class="text-gray-700">
+                    Atuação ética e comprometida com resultados.
+                </p>
+            </div>
+            <div class="text-center">
+                <div
+                    class="flex items-center justify-center w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-50 sm:w-12 sm:h-12">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 0 1-.982-3.172M9.497 14.25a7.454 7.454 0 0 0 .981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 0 0 7.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 0 0 2.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 0 1 2.916.52 6.003 6.003 0 0 1-5.395 4.972m0 0a6.726 6.726 0 0 1-2.749 1.35m0 0a6.772 6.772 0 0 1-3.044 0" />
+                    </svg>
+
+
+                </div>
+                <h6 class="text-4xl font-bold text-[#B49C73] text-deep-purple-accent-400">98%</h6>
+                <p class="mb-2 font-bold text-md">de Satisfação dos Clientes</p>
+                <p class="text-gray-700">
+                    Compromisso com excelência, transparência e responsabilidade.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ÁREAS DE ATUAÇÃO -->
+
+    <div id="areas-de-atuacao" class="px-4 py-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-7xl md:px-24 lg:px-8 lg:py-20">
+        <div data-aos="fade-zoom-in" data-aos-duration="1200" class="flex flex-col w-full mb-6 lg:justify-between lg:flex-row md:mb-8">
+            <div class="flex items-center mb-5 md:mb-6 group lg:max-w-xl">
+                <a href="/" aria-label="Item" class="mr-3">
+                    <div class="flex items-center justify-center w-16 h-16 rounded-full bg-indigo-50">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" />
+                        </svg>
+
+
+                    </div>
+                </a>
+                <h2 class="text-3xl font-bold leading-none tracking-tight text-gray-900 sm:text-4xl">
+                    <span class="inline-block mb-2"><a class="text-[#B49C73]">Áreas</a> de Atuação</span>
+                    <div
+                        class="h-1 ml-auto duration-300 origin-left transform bg-deep-purple-accent-400 scale-x-30 group-hover:scale-x-100">
+                    </div>
+                </h2>
+            </div>
+        </div>
+        <div class="grid gap-8 row-gap-5 mb-8 lg:grid-cols-3 lg:row-gap-8">
+            <div data-aos="fade-zoom-in" data-aos-duration="1200">
+                <img class="object-cover w-full h-auto mb-6 rounded shadow-lg md:h-auto xl:h-80"
+                    src="src/images/direito-civil.jpg" alt="" />
+                <p class="mb-2 text-xl text-[#B49C73] font-bold leading-none sm:text-2xl">
+                    Direito Civil
+                </p>
+                <p class="text-gray-700">
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.
+                </p>
+            </div>
+            <div data-aos="fade-zoom-in" data-aos-duration="1200">
+                <img class="object-cover w-full h-auto mb-6 rounded shadow-lg md:h-auto xl:h-80"
+                    src="src/images/direito-trabalhista.jpg" alt="" />
+                <p class="mb-2 text-xl text-[#B49C73] font-bold leading-none sm:text-2xl">
+                    Direito Trabalhista
+                </p>
+                <p class="text-gray-700">
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.
+                </p>
+            </div>
+            <div data-aos="fade-zoom-in" data-aos-duration="1200">
+                <img class="object-cover w-full h-auto mb-6 rounded shadow-lg md:h-auto xl:h-80"
+                    src="src/images/direito-previdenciario.jpg" alt="" />
+                <p class="mb-2 text-xl text-[#B49C73] font-bold leading-none sm:text-2xl">
+                    Direito Previdenciário
+                </p>
+                <p class="text-gray-700">
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.
+                </p>
+            </div>
+            <div data-aos="fade-zoom-in" data-aos-duration="1200">
+                <img class="object-cover w-full h-auto mb-6 rounded shadow-lg md:h-auto xl:h-80"
+                    src="src/images/direito-consumidor.jpg" alt="" />
+                <p class="mb-2 text-xl text-[#B49C73] font-bold leading-none sm:text-2xl">
+                    Direito do Consumidor
+                </p>
+                <p class="text-gray-700">
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.
+                </p>
+            </div>
+            <div data-aos="fade-zoom-in" data-aos-duration="1200">
+                <img class="object-cover w-full h-auto mb-6 rounded shadow-lg md:h-auto xl:h-80"
+                    src="src/images/direito-familia.jpg" alt="" />
+                <p class="mb-2 text-xl font-bold text-[#B49C73] leading-none sm:text-2xl">
+                    Direito de Família
+                </p>
+                <p class="text-gray-700">
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.
+                </p>
+            </div>
+            <div data-aos="fade-zoom-in" data-aos-duration="1200">
+                <img class="object-cover w-full h-auto mb-6 rounded shadow-lg md:h-auto xl:h-80"
+                    src="src/images/direito-penal.jpg" alt="" />
+                <p class="mb-2 text-xl text-[#B49C73] font-bold leading-none sm:text-2xl">
+                    Direito Penal
+                </p>
+                <p class="text-gray-700">
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.
+                </p>
+            </div>
+        </div>
+        <div class="text-center">
+            <a href="/" aria-label=""
+                class="inline-flex items-center font-semibold transition-colors duration-200 text-deep-purple-accent-400 hover:text-deep-purple-800">
+                Leia mais
+                <svg class="inline-block w-3 ml-2" fill="currentColor" viewBox="0 0 12 12">
+                    <path
+                        d="M9.707,5.293l-5-5A1,1,0,0,0,3.293,1.707L7.586,6,3.293,10.293a1,1,0,1,0,1.414,1.414l5-5A1,1,0,0,0,9.707,5.293Z">
+                    </path>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- ADVOGADOS/TIME -->
+
+    <div id="advogados" class="px-4 py-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-7xl md:px-24 lg:px-8 lg:py-20">
+        <div class="mx-auto mb-10 lg:max-w-xl sm:text-center">
+            <h2 data-aos="fade-zoom-in" data-aos-duration="1500" class="py-4 text-3xl font-bold leading-none tracking-tight sm:text-4xl">
+            Conheça nossos <a class="text-[#B49C73]">Advogados</a>
+            </h2>
+            <p data-aos="fade-zoom-in" data-aos-duration="1500" class="text-base text-gray-700 md:text-lg">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.
+            </p>
+        </div>
+        <div class="grid gap-10 mx-auto lg:grid-cols-2 lg:max-w-5xl">
+            <div class="grid sm:grid-cols-3">
+                <div class="w-full relative h-auto">
+                    <img class="w-full max-w-full h-auto rounded" src="src/images/people/rafael-almeida.jpg"
+                        alt="Person" />
+                </div>
+                <div data-aos="fade-zoom-in" data-aos-duration="1500" class="flex flex-col justify-center mt-5 sm:mt-0 sm:p-5 sm:col-span-2">
+                    <p class="text-lg text-[#B49C73] font-bold">Rafael Almeida</p>
+                    <p class="mb-4 text-xs text-gray-800">Advogado Civil e Empresarial</p>
+                    <p class="mb-4 text-sm tracking-wide text-gray-800">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt animi omnis eaque.
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M24,4.6c-0.9,0.4-1.8,0.7-2.8,0.8c1-0.6,1.8-1.6,2.2-2.7c-1,0.6-2,1-3.1,1.2c-0.9-1-2.2-1.6-3.6-1.6 c-2.7,0-4.9,2.2-4.9,4.9c0,0.4,0,0.8,0.1,1.1C7.7,8.1,4.1,6.1,1.7,3.1C1.2,3.9,1,4.7,1,5.6c0,1.7,0.9,3.2,2.2,4.1 C2.4,9.7,1.6,9.5,1,9.1c0,0,0,0,0,0.1c0,2.4,1.7,4.4,3.9,4.8c-0.4,0.1-0.8,0.2-1.3,0.2c-0.3,0-0.6,0-0.9-0.1c0.6,2,2.4,3.4,4.6,3.4 c-1.7,1.3-3.8,2.1-6.1,2.1c-0.4,0-0.8,0-1.2-0.1c2.2,1.4,4.8,2.2,7.5,2.2c9.1,0,14-7.5,14-14c0-0.2,0-0.4,0-0.6 C22.5,6.4,23.3,5.5,24,4.6z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M22,0H2C0.895,0,0,0.895,0,2v20c0,1.105,0.895,2,2,2h11v-9h-3v-4h3V8.413c0-3.1,1.893-4.788,4.659-4.788 c1.325,0,2.463,0.099,2.795,0.143v3.24l-1.918,0.001c-1.504,0-1.795,0.715-1.795,1.763V11h4.44l-1,4h-3.44v9H22c1.105,0,2-0.895,2-2 V2C24,0.895,23.105,0,22,0z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="grid sm:grid-cols-3">
+                <div class="w-full relative h-auto">
+                    <img class="w-full max-w-full h-auto rounded" src="src/images/people/camila-torres.jpg"
+                        alt="Person" />
+                </div>
+                <div data-aos="fade-zoom-in" data-aos-duration="1500" class="flex flex-col justify-center mt-5 sm:mt-0 sm:p-5 sm:col-span-2">
+                    <p class="text-lg text-[#B49C73] font-bold">Camila Torres</p>
+                    <p class="mb-4 text-xs text-gray-800">Especialista em Direito Trabalhista</p>
+                    <p class="mb-4 text-sm tracking-wide text-gray-800">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt animi omnis eaque.
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M24,4.6c-0.9,0.4-1.8,0.7-2.8,0.8c1-0.6,1.8-1.6,2.2-2.7c-1,0.6-2,1-3.1,1.2c-0.9-1-2.2-1.6-3.6-1.6 c-2.7,0-4.9,2.2-4.9,4.9c0,0.4,0,0.8,0.1,1.1C7.7,8.1,4.1,6.1,1.7,3.1C1.2,3.9,1,4.7,1,5.6c0,1.7,0.9,3.2,2.2,4.1 C2.4,9.7,1.6,9.5,1,9.1c0,0,0,0,0,0.1c0,2.4,1.7,4.4,3.9,4.8c-0.4,0.1-0.8,0.2-1.3,0.2c-0.3,0-0.6,0-0.9-0.1c0.6,2,2.4,3.4,4.6,3.4 c-1.7,1.3-3.8,2.1-6.1,2.1c-0.4,0-0.8,0-1.2-0.1c2.2,1.4,4.8,2.2,7.5,2.2c9.1,0,14-7.5,14-14c0-0.2,0-0.4,0-0.6 C22.5,6.4,23.3,5.5,24,4.6z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M22,0H2C0.895,0,0,0.895,0,2v20c0,1.105,0.895,2,2,2h11v-9h-3v-4h3V8.413c0-3.1,1.893-4.788,4.659-4.788 c1.325,0,2.463,0.099,2.795,0.143v3.24l-1.918,0.001c-1.504,0-1.795,0.715-1.795,1.763V11h4.44l-1,4h-3.44v9H22c1.105,0,2-0.895,2-2 V2C24,0.895,23.105,0,22,0z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="grid sm:grid-cols-3">
+                <div class="w-full relative h-auto">
+                    <img class="w-full max-w-full h-auto rounded" src="src/images/people/mariana-lopes.jpg"
+                        alt="Person" />
+                </div>
+                <div data-aos="fade-zoom-in" data-aos-duration="1500" class="flex flex-col justify-center mt-5 sm:mt-0 sm:p-5 sm:col-span-2">
+                    <p class="text-lg text-[#B49C73] font-bold">Mariana Lopes</p>
+                    <p class="mb-4 text-xs text-gray-800">Advogada Previdenciária</p>
+                    <p class="mb-4 text-sm tracking-wide text-gray-800">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt animi omnis eaque.
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M24,4.6c-0.9,0.4-1.8,0.7-2.8,0.8c1-0.6,1.8-1.6,2.2-2.7c-1,0.6-2,1-3.1,1.2c-0.9-1-2.2-1.6-3.6-1.6 c-2.7,0-4.9,2.2-4.9,4.9c0,0.4,0,0.8,0.1,1.1C7.7,8.1,4.1,6.1,1.7,3.1C1.2,3.9,1,4.7,1,5.6c0,1.7,0.9,3.2,2.2,4.1 C2.4,9.7,1.6,9.5,1,9.1c0,0,0,0,0,0.1c0,2.4,1.7,4.4,3.9,4.8c-0.4,0.1-0.8,0.2-1.3,0.2c-0.3,0-0.6,0-0.9-0.1c0.6,2,2.4,3.4,4.6,3.4 c-1.7,1.3-3.8,2.1-6.1,2.1c-0.4,0-0.8,0-1.2-0.1c2.2,1.4,4.8,2.2,7.5,2.2c9.1,0,14-7.5,14-14c0-0.2,0-0.4,0-0.6 C22.5,6.4,23.3,5.5,24,4.6z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M22,0H2C0.895,0,0,0.895,0,2v20c0,1.105,0.895,2,2,2h11v-9h-3v-4h3V8.413c0-3.1,1.893-4.788,4.659-4.788 c1.325,0,2.463,0.099,2.795,0.143v3.24l-1.918,0.001c-1.504,0-1.795,0.715-1.795,1.763V11h4.44l-1,4h-3.44v9H22c1.105,0,2-0.895,2-2 V2C24,0.895,23.105,0,22,0z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="grid sm:grid-cols-3">
+                <div class="w-full relative h-auto">
+                    <img class="w-full max-w-full h-auto rounded" src="src/images/people/felipe-andrade.jpg"
+                        alt="Person" />
+                </div>
+                <div data-aos="fade-zoom-in" data-aos-duration="1500" class="flex flex-col justify-center mt-5 sm:mt-0 sm:p-5 sm:col-span-2">
+                    <p class="text-lg text-[#B49C73] font-bold">Felipe Andrade</p>
+                    <p class="mb-4 text-xs text-gray-800">Advogado de Família e Sucessões</p>
+                    <p class="mb-4 text-sm tracking-wide text-gray-800">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt animi omnis eaque.
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M24,4.6c-0.9,0.4-1.8,0.7-2.8,0.8c1-0.6,1.8-1.6,2.2-2.7c-1,0.6-2,1-3.1,1.2c-0.9-1-2.2-1.6-3.6-1.6 c-2.7,0-4.9,2.2-4.9,4.9c0,0.4,0,0.8,0.1,1.1C7.7,8.1,4.1,6.1,1.7,3.1C1.2,3.9,1,4.7,1,5.6c0,1.7,0.9,3.2,2.2,4.1 C2.4,9.7,1.6,9.5,1,9.1c0,0,0,0,0,0.1c0,2.4,1.7,4.4,3.9,4.8c-0.4,0.1-0.8,0.2-1.3,0.2c-0.3,0-0.6,0-0.9-0.1c0.6,2,2.4,3.4,4.6,3.4 c-1.7,1.3-3.8,2.1-6.1,2.1c-0.4,0-0.8,0-1.2-0.1c2.2,1.4,4.8,2.2,7.5,2.2c9.1,0,14-7.5,14-14c0-0.2,0-0.4,0-0.6 C22.5,6.4,23.3,5.5,24,4.6z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="/" class="text-gray-600 transition-colors duration-300 hover:text-[#B49C73]">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5">
+                                <path
+                                    d="M22,0H2C0.895,0,0,0.895,0,2v20c0,1.105,0.895,2,2,2h11v-9h-3v-4h3V8.413c0-3.1,1.893-4.788,4.659-4.788 c1.325,0,2.463,0.099,2.795,0.143v3.24l-1.918,0.001c-1.504,0-1.795,0.715-1.795,1.763V11h4.44l-1,4h-3.44v9H22c1.105,0,2-0.895,2-2 V2C24,0.895,23.105,0,22,0z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEPOIMENTOS -->
+
+    <section id="depoimentos" class="bg-white py-16">
+        <div data-aos="fade-up" data-aos-duration="2000" class="container px-6 py-10 mx-auto">
+            <h1 class="text-3xl font-bold text-center lg:text-3x1">
+                O que nossos <span class="text-[#B49C73]">Clientes</span> dizem
+            </h1>
+
+            <p class="max-w-2xl mx-auto mt-6 text-center text-gray-800">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo incidunt ex placeat modi magni quia error
+                alias, adipisci rem similique, at omnis eligendi optio eos harum.
+            </p>
+
+            <section class="grid grid-cols-1 gap-8 mt-8 xl:mt-12 lg:grid-cols-2 xl:grid-cols-3">
+                <div class="p-8 border rounded-lg dark:border-gray-800">
+                    <p class="leading-loose text-gray-800">
+                        “Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore quibusdam ducimus libero ad
+                        tempora doloribus expedita laborum saepe voluptas perferendis delectus assumenda rerum, culpa
+                        aperiam dolorum, obcaecati corrupti aspernatur a.”.
+                    </p>
+
+                    <div class="flex items-center mt-8 -mx-2">
+                        <img class="object-cover mx-2 rounded-full w-14 shrink-0 h-14"
+                            src="src/images/testimonials/pedro.jpg" alt="">
+
+                        <div class="mx-2">
+                            <h1 class="font-bold text-[#B49C73]">Pedro Roberto</h1>
+                            <span class="text-sm text-gray-800">Empresário do Setor Comercial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 border rounded-lg dark:border-gray-700">
+                    <p class="leading-loose text-gray-800">
+                        “Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore quibusdam ducimus libero ad
+                        tempora doloribus expedita laborum saepe voluptas perferendis delectus assumenda rerum, culpa
+                        aperiam dolorum, obcaecati corrupti aspernatur a.”.
+                    </p>
+
+                    <div class="flex items-center mt-8 -mx-2">
+                        <img class="object-cover mx-2 rounded-full w-14 shrink-0 h-14"
+                            src="src/images/testimonials/jamylle.jpg" alt="">
+
+                        <div class="mx-2">
+                            <h1 class="font-bold text-[#B49C73]">Jamylle Bessa</h1>
+                            <span class="text-sm text-gray-800">Servidora Pública</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 border rounded-lg dark:border-gray-700">
+                    <p class="leading-loose text-gray-800">
+                        “Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore quibusdam ducimus libero ad
+                        tempora doloribus expedita laborum saepe voluptas perferendis delectus assumenda rerum, culpa
+                        aperiam dolorum, obcaecati corrupti aspernatur a.”.
+                    </p>
+
+                    <div class="flex items-center mt-8 -mx-2">
+                        <img class="object-cover mx-2 rounded-full w-14 shrink-0 h-14"
+                            src="src/images/testimonials/yumi.jpg" alt="">
+
+                        <div class="mx-2">
+                            <h1 class="font-bold text-[#B49C73]">Nayara Yumi</h1>
+                            <span class="text-sm text-gray-800">Gestora de RH</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+
+    <section id="contato" class="bg-[#37373F]">
+        <div data-aos="fade-zoom-in" data-aos-duration="1300" class="container px-6 py-12 mx-auto">
+            <div>
+                <p class="font-medium text-[#B49C73]">Entre em Contato</p>
+
+                <h1 class="mt-2 text-2xl font-semibold text-gray-800 md:text-3xl dark:text-white">Fale com nossa equipe
+                    jurídica</h1>
+
+                <p class="mt-3 text-gray-500 dark:text-gray-400">Estamos prontos para analisar seu caso. Preencha o
+                    formulário ou entre em contato pelos canais abaixo.</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-12 mt-10 lg:grid-cols-2">
+                <div class="grid grid-cols-1 gap-12 md:grid-cols-2">
+                    <div>
+                        <span class="inline-block p-3 text-black rounded-full bg-indigo-50 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                            </svg>
+                        </span>
+
+                        <h2 class="mt-4 text-base font-medium text-gray-800 dark:text-white">Email</h2>
+                        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">Envie sua mensagem e retornaremos o
+                            mais breve possível.</p>
+                        <p class="mt-2 text-sm text-[#B49C73]">contato@verticejustica.com.br</p>
+                    </div>
+
+                    <div>
+                        <span class="inline-block p-3 text-black rounded-full bg-indigo-50 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
+                            </svg>
+
+                        </span>
+
+                        <h2 class="mt-4 text-base font-medium text-gray-800 dark:text-white">Atendimento via WhatsApp
+                        </h2>
+                        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">Atendimento rápido e direto com nossa
+                            equipe.</p>
+                        <p class="mt-2 text-sm text-[#B49C73]">Iniciar conversa</p>
+                    </div>
+
+                    <div>
+                        <span class="inline-block p-3 text-black rounded-full bg-indigo-50 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                            </svg>
+                        </span>
+
+                        <h2 class="mt-4 text-base font-medium text-gray-800 dark:text-white">Escritório</h2>
+                        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">Atendimento presencial com horário
+                            agendado.</p>
+                        <p class="mt-2 text-sm text-[#B49C73]">Av. Paulista, 1000 – Sala 1201 São Paulo – SP, 01310-100
+                            AU</p>
+                    </div>
+
+                    <div>
+                        <span class="inline-block p-3 text-black rounded-full bg-indigo-50 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                            </svg>
+                        </span>
+
+                        <h2 class="mt-4 text-base font-medium text-gray-800 dark:text-white">Telefone</h2>
+                        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">Atendimento de segunda a sexta, das 8h
+                            às 18h.</p>
+                        <p class="mt-2 text-sm text-[#B49C73]">(11) 4000-0000</p>
+                    </div>
+                </div>
+
+                <div class="p-4 py-6 rounded-lg bg-[#2D2D34] md:p-8">
+                    <form>
+                        <div class="-mx-2 md:items-center md:flex">
+                            <div class="flex-1 px-2">
+                                <label class="block mb-2 text-sm text-gray-600 dark:text-gray-200">Nome</label>
+                                <input type="text" placeholder="Pedro"
+                                    class="block w-full px-5 py-2.5 mt-2 text-gray-700 placeholder-gray-500 bg-white border border-gray-200 rounded-lg dark:placeholder-gray-500 dark:bg-[#2D2D34] dark:text-gray-300 dark:border-gray-500" />
+                            </div>
+
+                            <div class="flex-1 px-2 mt-4 md:mt-0">
+                                <label class="block mb-2 text-sm text-gray-600 dark:text-gray-200">Sobrenome</label>
+                                <input type="text" placeholder="Roberto"
+                                    class="block w-full px-5 py-2.5 mt-2 text-gray-500 placeholder-gray-400 bg-white border border-gray-200 rounded-lg dark:placeholder-gray-500 dark:bg-[#2D2D34] dark:text-gray-300 dark:border-gray-500" />
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <label class="block mb-2 text-sm text-gray-600 dark:text-gray-200">Seu email</label>
+                            <input type="email" placeholder="pedroroberto@exemplo.com"
+                                class="block w-full px-5 py-2.5 mt-2 text-gray-700 placeholder-gray-400 bg-white border border-gray-200 rounded-lg dark:placeholder-gray-500 dark:bg-[#2D2D34] dark:text-gray-300 dark:border-gray-500" />
+                        </div>
+
+                        <div class="w-full mt-4">
+                            <label class="block mb-2 text-sm text-gray-600 dark:text-gray-200">Mensagem</label>
+                            <textarea
+                                class="block w-full h-32 px-5 py-2.5 mt-2 text-gray-700 placeholder-gray-400 bg-white border border-gray-200 rounded-lg md:h-56 dark:placeholder-gray-500 dark:bg-[#2D2D34] dark:text-gray-300 dark:border-gray-500"
+                                placeholder="Mensagem"></textarea>
+                        </div>
+
+                        <button
+                            class="w-full px-6 py-3 mt-4 text-sm font-medium tracking-wide text-white duration-300 transform bg-[#B49C73] rounded-lg hover:bg-[#C6AD83]">
+                            Enviar
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+
+<script src="src/JS/script.js"></script>
+
+
+</html>
